@@ -1,0 +1,32 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.qwerrrtttyyy.mcreplica'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.qwerrrtttyyy.mcreplica"
+        minSdk 22
+        targetSdk 34
+        versionCode 3
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

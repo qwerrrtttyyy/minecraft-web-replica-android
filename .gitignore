@@ -1,0 +1,33 @@
+# Dependencies and caches
+node_modules/
+
+# Gradle and build outputs
+.gradle/
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local SDK configuration
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.navigation/
+captures/
+
+# Logs
+*.log
+
+# Keystores and signing material
+*.jks
+*.keystore
+keystore/
+
+# Copied web assets are generated from the main web repository.
+app/src/main/assets/public/*
+!app/src/main/assets/public/.gitkeep
